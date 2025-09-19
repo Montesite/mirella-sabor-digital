@@ -35,7 +35,7 @@ const Header = () => {
           <img 
             src="/logo-mirella-new.png" 
             alt="Mirella Salgados - Logo" 
-            className="h-14 w-auto transition-transform duration-300 hover:scale-105"
+            className="h-16 w-auto transition-transform duration-300 hover:scale-105"
           />
         </div>
         
