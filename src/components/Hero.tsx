@@ -31,9 +31,9 @@ const Hero = () => {
           {/* Company logo */}
           <div className="mb-8 animate-fadeIn">
             <img 
-              src="/logo-mirella.png" 
+              src="/logo-mirella-new.png" 
               alt="Mirella Salgados - Salgados Artesanais" 
-              className="h-32 w-auto mx-auto drop-shadow-lg"
+              className="h-40 w-auto mx-auto drop-shadow-2xl"
             />
           </div>
 
