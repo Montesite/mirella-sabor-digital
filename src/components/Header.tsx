@@ -33,9 +33,9 @@ const Header = () => {
       <div className="container mx-auto px-4 h-20 flex items-center justify-between">
         <div className="flex items-center space-x-3">
           <img 
-            src="/logo-mirella.png" 
+            src="/logo-mirella-new.png" 
             alt="Mirella Salgados - Logo" 
-            className="h-12 w-auto transition-transform duration-300 hover:scale-105"
+            className="h-14 w-auto transition-transform duration-300 hover:scale-105"
           />
         </div>
         
