@@ -33,7 +33,7 @@ const Hero = () => {
             <img 
               src="/logo-mirella-new.png" 
               alt="Mirella Salgados - Salgados Artesanais" 
-              className="h-40 w-auto mx-auto drop-shadow-2xl"
+              className="h-64 md:h-80 w-auto mx-auto drop-shadow-2xl"
             />
           </div>
 
