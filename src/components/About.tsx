@@ -1,3 +1,5 @@
+import { ProductCarousel } from "@/components/ProductCarousel";
+
 const About = () => {
   return (
     <section id="sobre" className="py-20 bg-gradient-to-b from-muted/30 to-transparent">
@@ -85,6 +87,14 @@ const About = () => {
               <p className="text-muted-foreground text-sm">Atendimento de excelência e pontualidade</p>
             </div>
           </div>
+        </div>
+
+        {/* Product Gallery Carousel */}
+        <div className="mt-16">
+          <h3 className="text-2xl font-bold text-center mb-8 text-foreground">
+            Nossos produtos
+          </h3>
+          <ProductCarousel />
         </div>
       </div>
     </section>
