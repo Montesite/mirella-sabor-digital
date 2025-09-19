@@ -20,6 +20,15 @@ const salgadosImages = [
   { src: "/assets/salgados-7.jpg", alt: "Mesa servida com variedades de salgados" },
   { src: "/assets/salgados-8.jpg", alt: "Coxinhas tradicionais em cestinha" },
   { src: "/assets/salgados-9.jpg", alt: "Apresentação elegante de salgados gourmet" },
+  { src: "/assets/salgados-10.jpg", alt: "Caixas de salgados organizadas para entrega" },
+  { src: "/assets/salgados-11.jpg", alt: "Coxinhas douradas em caixa de transporte" },
+  { src: "/assets/salgados-12.jpg", alt: "Mix de coxinhas e rolinhos organizados" },
+  { src: "/assets/salgados-13.jpg", alt: "Prato gourmet com salgados especiais" },
+  { src: "/assets/salgados-14.jpg", alt: "Torta salgada artesanal decorada" },
+  { src: "/assets/salgados-15.jpg", alt: "Mesa de frios e salgados para eventos" },
+  { src: "/assets/salgados-16.jpg", alt: "Torta especial cortada e apresentada" },
+  { src: "/assets/salgados-17.jpg", alt: "Esfihas frescas com temperos especiais" },
+  { src: "/assets/salgados-18.jpg", alt: "Mesa completa para eventos empresariais" },
 ];
 
 export function ProductCarousel() {
