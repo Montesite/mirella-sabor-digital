@@ -29,6 +29,11 @@ const salgadosImages = [
   { src: "/assets/salgados-16.jpg", alt: "Torta especial cortada e apresentada" },
   { src: "/assets/salgados-17.jpg", alt: "Esfihas frescas com temperos especiais" },
   { src: "/assets/salgados-18.jpg", alt: "Mesa completa para eventos empresariais" },
+  { src: "/assets/salgados-19.jpg", alt: "Mesa de doces e salgados para festas" },
+  { src: "/assets/salgados-20.jpg", alt: "Apresentação gourmet com variedades especiais" },
+  { src: "/assets/salgados-21.jpg", alt: "Mesa de café da manhã com salgados e doces" },
+  { src: "/assets/salgados-22.jpg", alt: "Torta especial com frios e petiscos" },
+  { src: "/assets/salgados-23.jpg", alt: "Mesa completa com variedades para eventos" },
 ];
 
 export function ProductCarousel() {
