@@ -73,8 +73,9 @@ const Contact = () => {
                   <div>
                     <h3 className="font-semibold text-foreground mb-2">Horário de funcionamento</h3>
                     <div className="text-muted-foreground space-y-1">
-                      <p>Segunda a Sexta: 08:00 às 18:00</p>
-                      <p>Sábado: 08:00 às 13:00</p>
+                      <p>Segunda: 08:00 às 17:00</p>
+                      <p>Terça a Sexta: 08:00 às 18:00</p>
+                      <p>Sábado: agendar horário</p>
                       <p>Domingo: Fechado</p>
                     </div>
                   </div>
